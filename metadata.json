@@ -1,0 +1,6 @@
+{
+  "name": "DROMICS — Content & Growth Partner",
+  "description": "End-to-end creative studio handling retention-first video editing, packaging, hooks, and full-channel social media management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
